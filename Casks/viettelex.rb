@@ -1,6 +1,6 @@
 cask "viettelex" do
-  version "1.9.22"
-  sha256 "fefec48478b7efb1923b5c6fd867ce46e85f6a9a2f416b57d00d77a12c9f0ada"
+  version "1.9.23"
+  sha256 "89dfb17443fce164201a2f1fd722e2b025e83f7f7c254b39fc195f23591ca72e"
 
   url "https://github.com/ptrinh/viettelex/releases/download/v#{version}/VietTelex-#{version}.app.zip"
   name "ViệtTelex"
